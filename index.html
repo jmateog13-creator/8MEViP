@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activitats Visual i Plàstica 8M - 1r ESO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fdfaef;
+            background-image: radial-gradient(#e9d5ff 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(233, 213, 255, 0.5);
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 antialiased min-h-screen pb-12">
+
+    <!-- Header -->
+    <header class="bg-purple-700 text-white py-12 px-6 shadow-lg text-center rounded-b-3xl relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none">
+            <!-- Elements decoratius: Pinzell i Paleta -->
+            <svg class="absolute top-4 left-10 w-24 h-24" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M20.71 5.63l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-3.12 3.12-1.93-1.91-1.41 1.41 1.42 1.42L3 16.25V21h4.75l8.92-8.92 1.42 1.42 1.41-1.41-1.92-1.92 3.12-3.12c.4-.4.4-1.03.01-1.42zM6.92 19L5 17.08l8.06-8.06 1.92 1.92L6.92 19z" />
+            </svg>
+            <svg class="absolute bottom-4 right-10 w-32 h-32" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M12 22C6.49 22 2 17.51 2 12S6.49 2 12 2s10 4.04 10 9c0 3.31-2.69 6-6 6h-1.77c-.28 0-.5.22-.5.5 0 .12.05.23.13.33.41.47.64 1.06.64 1.67 0 1.38-1.12 2.5-2.5 2.5zm0-18c-4.41 0-8 3.59-8 8s3.59 8 8 8c.28 0 .5-.22.5-.5 0-.16-.08-.28-.14-.35-.41-.46-.63-1.05-.63-1.65 0-1.38 1.12-2.5 2.5-2.5H16c2.21 0 4-1.79 4-4 0-3.86-3.59-7-8-7z" />
+                <circle cx="6.5" cy="11.5" r="1.5" />
+                <circle cx="9.5" cy="7.5" r="1.5" />
+                <circle cx="14.5" cy="7.5" r="1.5" />
+                <circle cx="17.5" cy="11.5" r="1.5" />
+            </svg>
+        </div>
+        <div class="max-w-4xl mx-auto relative z-10">
+            <span
+                class="bg-purple-300 text-purple-900 text-sm font-bold px-3 py-1 rounded-full uppercase tracking-wide">Visual
+                i Plàstica | 1r d'ESO</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold mt-4 mb-2">Art, Imatge i Feminisme</h1>
+            <p class="text-xl md:text-2xl font-light text-purple-100">Dues hores per conèixer grans artistes i crear la
+                nostra pròpia obra d'art al seu estil.</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 mt-10 space-y-12">
+
+        <!-- ACTIVITAT 1: ESTEREOTIPS VISUALS -->
+        <section
+            class="glass-card p-8 rounded-3xl shadow-xl transition hover:shadow-2xl border-t-8 border-t-purple-400">
+            <h2 class="text-3xl font-bold text-purple-800 mb-4 inline-block">1. Identificar estereotips visuals 👁️</h2>
+
+            <div class="mb-6 space-y-3">
+                <p class="text-lg"><span class="text-xl">📌</span> <strong>Objectiu:</strong> Aprendre a llegir les
+                    imatges de forma crítica.</p>
+                <p class="text-lg"><span class="text-xl">🔷</span> <strong>Instruccions:</strong> Llegiu les següents
+                    descripcions d'imatges. Indiqueu si creieu que reprodueixen un <strong>Estereotip Masclista</strong>
+                    o si és una <strong>Imatge Empoderadora / Trencadora</strong>.</p>
+            </div>
+
+            <!-- Joc Interactiu -->
+            <div class="bg-purple-50 p-6 rounded-2xl border border-purple-200 mt-6" id="quiz-container">
+                <div class="space-y-4" id="quiz-list">
+                    <!-- Les preguntes es generen amb JavaScript -->
+                </div>
+
+                <div class="mt-8 flex justify-center gap-4">
+                    <button onclick="checkAnswers()"
+                        class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition transform hover:scale-105">
+                        Comprova les respostes
+                    </button>
+                    <button onclick="resetQuiz()"
+                        class="bg-white hover:bg-gray-100 text-purple-700 border border-purple-300 font-bold py-3 px-8 rounded-full shadow transition">
+                        Neteja
+                    </button>
+                </div>
+
+                <!-- Resultat -->
+                <div id="quiz-result" class="mt-6 text-center text-xl font-bold hidden p-4 rounded-xl"></div>
+            </div>
+        </section>
+
+        <!-- ACTIVITAT 2: YAYOI KUSAMA I ELS PUNTS -->
+        <section class="glass-card p-8 rounded-3xl shadow-xl transition hover:shadow-2xl border-t-8 border-t-pink-400">
+            <h2 class="text-3xl font-bold text-purple-800 mb-4 inline-block">2. L'Art dels Punts: Yayoi Kusama 🔴</h2>
+
+            <div class="mb-6 space-y-3">
+                <p class="text-lg"><span class="text-xl">📌</span> <strong>Objectiu:</strong> Conèixer una artista
+                    revolucionària i la seva tècnica estrella.</p>
+                <p class="text-lg text-gray-700">Per celebrar el 8M, ens inspirarem en <strong>Yayoi Kusama</strong>,
+                    una artista japonesa famosa a tot el món. Des de petita, veia el món ple de punts i va decidir
+                    pintar-ho absolutament tot amb ells: quadres, escultures, habitacions senceres i fins i tot la seva
+                    pròpia roba!</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border-2 border-red-200 mt-6">
+                <h3 class="font-bold text-xl text-red-700 mb-2">La Tècnica del Puntillisme (Versió Kusama)</h3>
+                <p class="text-gray-700 mb-4">En lloc de pintar arrossegant el llapis o el pinzell, la imatge es crea
+                    <strong>només fent punts</strong>. Depenent de si els punts estan més junts o més separats, i dels
+                    colors que barregem, crearem diferents efectes i volums.
+                </p>
+                <div class="bg-red-50 p-4 rounded-lg text-sm border-l-4 border-red-400">
+                    <strong>Regles del seu estil:</strong>
+                    <ul class="list-disc list-inside mt-2 space-y-1 text-gray-800">
+                        <li>Molta paciència: no es pot fer línies, només punts!</li>
+                        <li>Punts de diferents mides: uns molt grans, altres minúsculs.</li>
+                        <li>Colors molt vius i que contrastin molt entre ells (ex: groc i negre, lila i verd).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITAT 3: TALLER PRÀCTIC (PUNTILLISME PER FASES) -->
+        <section
+            class="glass-card p-8 rounded-3xl shadow-xl transition hover:shadow-2xl border-4 border-yellow-300 relative overflow-hidden mt-12">
+            <div class="absolute -right-10 -top-10 w-32 h-32 bg-yellow-100 rounded-full opacity-50 pointer-events-none">
+            </div>
+            <h2 class="text-4xl font-black text-yellow-800 mb-4 relative z-10">3. El Taller: Treball pas a pas 🖌️</h2>
+
+            <div class="space-y-6 relative z-10">
+                <p class="text-xl text-gray-800">Fer puntillisme de qualitat <strong>requereix molt de temps i
+                        paciència</strong>. No és una cursa! Seguirem aquestes fases per assegurar-nos que queda
+                    perfecte:</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- FASE 1 -->
+                    <div class="bg-white p-5 rounded-xl border border-yellow-200 shadow-sm relative">
+                        <div
+                            class="absolute -top-3 -left-3 bg-yellow-400 text-yellow-900 font-bold w-8 h-8 rounded-full flex items-center justify-center">
+                            1</div>
+                        <h3 class="font-bold text-lg mb-2 text-yellow-700 ml-4">Planificació i Esbós</h3>
+                        <p class="text-sm text-gray-700 mb-2">Penseu què voleu dibuixar (un símbol del 8M, una dona
+                            referent, natura, lletres...) i feu el dibuix <strong>MOLT fluix</strong> a llapis.</p>
+                        <p class="text-sm text-red-600 font-bold bg-red-50 p-2 rounded">⚠️ ALERTA: No podeu agafar els
+                            colors fins que el professor/a us doni el vistiplau de l'esbós.</p>
+                    </div>
+
+                    <!-- FASE 2 -->
+                    <div class="bg-white p-5 rounded-xl border border-yellow-200 shadow-sm relative">
+                        <div
+                            class="absolute -top-3 -left-3 bg-yellow-400 text-yellow-900 font-bold w-8 h-8 rounded-full flex items-center justify-center">
+                            2</div>
+                        <h3 class="font-bold text-lg mb-2 text-yellow-700 ml-4">La Figura Principal</h3>
+                        <p class="text-sm text-gray-700">Comenceu a omplir la figura central amb punts. Recordeu:
+                            <strong class="text-red-500">PROHIBIT FER LÍNIES O RATLLAR</strong>.
+                        </p>
+                        <p class="text-sm text-gray-600 mt-2 italic">Si acabeu ràpid, vol dir que els punts estan massa
+                            separats. Heu de fer-ne més fins que quedi dens!</p>
+                    </div>
+
+                    <!-- FASE 3 -->
+                    <div class="bg-white p-5 rounded-xl border border-yellow-200 shadow-sm relative">
+                        <div
+                            class="absolute -top-3 -left-3 bg-yellow-400 text-yellow-900 font-bold w-8 h-8 rounded-full flex items-center justify-center">
+                            3</div>
+                        <h3 class="font-bold text-lg mb-2 text-yellow-700 ml-4">El Fons (La prova de foc)</h3>
+                        <p class="text-sm text-gray-700">En l'art de Yayoi Kusama, el fons mai es queda blanc. Heu
+                            d'omplir tot el fons del full amb punts d'un color que contrasti amb el dibuix principal.
+                        </p>
+                    </div>
+
+                    <!-- FASE 4 -->
+                    <div class="bg-white p-5 rounded-xl border border-yellow-200 shadow-sm relative">
+                        <div
+                            class="absolute -top-3 -left-3 bg-yellow-400 text-yellow-900 font-bold w-8 h-8 rounded-full flex items-center justify-center">
+                            4</div>
+                        <h3 class="font-bold text-lg mb-2 text-yellow-700 ml-4">Detalls i Volum</h3>
+                        <p class="text-sm text-gray-700">Afegiu punts més foscos a les vores per crear ombres, i deixeu
+                            punts més clars al centre per crear llum.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITAT 4: LA CARTELA DEL MUSEU (PELS QUE ACABEN RÀPID) -->
+        <section
+            class="glass-card p-8 rounded-3xl shadow-xl transition hover:shadow-2xl border-t-8 border-t-blue-400 mt-12">
+            <h2 class="text-3xl font-bold text-blue-800 mb-4 inline-block">4. La Cartela del Museu 🏷️</h2>
+
+            <div class="space-y-4">
+                <p class="text-lg text-gray-700">Has acabat de puntejar tot el full (fons inclòs)? Perfecte! Al museu,
+                    cada gran obra d'art va acompanyada d'una targeta explicativa anomenada <strong>Cartela</strong>.
+                </p>
+
+                <div class="bg-blue-50 p-5 rounded-xl border border-blue-200">
+                    <p class="mb-3 text-gray-800">Agafa un tros de cartolina o paper i escriu la teva cartela amb lletra
+                        molt clara i artística per posar-la al costat del teu dibuix:</p>
+
+                    <ul class="space-y-3 text-gray-700 font-mono text-sm bg-white p-4 rounded shadow-inner">
+                        <li><strong class="text-blue-600">TÍTOL DE L'OBRA:</strong> (Inventa un títol original)</li>
+                        <li><strong class="text-blue-600">ARTISTA:</strong> (El teu nom i cognoms)</li>
+                        <li><strong class="text-blue-600">TÈCNICA:</strong> Puntillisme sobre paper (Homenatge a Y.
+                            Kusama)</li>
+                        <li><strong class="text-blue-600">SIGNIFICAT:</strong> (Escriu 3 línies explicant per què has
+                            triat aquests colors o figures i quina relació té amb el Dia de la Dona).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVITAT FINAL: COMPARTIM -->
+        <section
+            class="glass-card p-8 rounded-3xl shadow-xl transition hover:shadow-2xl bg-gradient-to-br from-purple-50 to-white border-l-8 border-l-purple-500 mt-12">
+            <h2 class="text-3xl font-bold text-purple-800 mb-4 inline-block">5. La nostra Galeria d'Art 🏛️</h2>
+
+            <div class="space-y-4">
+                <p class="text-lg text-gray-700">Els últims 15 minuts de la classe els dedicarem a muntar la nostra
+                    exposició a l'aula.</p>
+
+                <div class="bg-purple-100 p-5 rounded-xl border border-purple-200">
+                    <h3 class="font-bold text-purple-800 text-xl mb-2">Instruccions finals:</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700">
+                        <li><strong>Firmeu l'obra</strong> (com fan els grans artistes) a la cantonada inferior dreta.
+                        </li>
+                        <li>Poseu la vostra <strong>Cartela</strong> enganxada just al costat o a sota del vostre
+                            quadre.</li>
+                        <li>Enganxarem tots els dibuixos a la pissarra o al mural de la classe per fer un tomb i
+                            observar la paciència i l'art de tota la classe!</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center mt-16 mb-8 text-gray-500 text-sm">
+        <p>Creat per a les classes d'Educació Visual i Plàstica | 1r d'ESO</p>
+    </footer>
+
+    <!-- Script pel Joc d'Estereotips -->
+    <script>
+        const quizData = [
+            { text: "A l'anunci, la mare està molt feliç netejant la cuina mentre el pare llegeix el diari.", type: "estereotip", info: "L'esfera domèstica i de cures històricament (i publicitàriament) s'ha assignat només a les dones." },
+            { text: "Una heroïna de còmic o videojoc que va a la batalla amb una armadura que només li cobreix el 10% del cos.", type: "estereotip", info: "Hipersexualització: Dissenyar personatges femenins pensant només en agradar al públic masculí, ignorant la lògica." },
+            { text: "Fotografia on es veu una noia jove amb la granota bruta de greix arreglant el motor d'un cotxe de carreres.", type: "trencadora", info: "Trenca l'estereotip de que la mecànica o la força física és només per homes." },
+            { text: "Un quadre clàssic on els homes estan reunits debatint filosofia i les dones només hi apareixen nues com a element decoratiu.", type: "estereotip", info: "En gran part de l'art clàssic, la dona és vista com a objecte (Musa) i no com a subjecte actiu (Creadora)." },
+            { text: "Una il·lustració mostrant a dones de diferents mides, colors de pell i edats, abraçades i somrient.", type: "trencadora", info: "Celebra la diversitat corporal, lluitant contra el cànon de bellesa únic i irreal." },
+            { text: "En un catàleg de joguines, les nenes surten a la secció rosa jugant amb bebès i cuinetes, i els nens a la secció blava amb eines i cotxes.", type: "estereotip", info: "Màrqueting de gènere: imposar des de la infància quins són els rols 'correctes' per a cada sexe." }
+        ];
+
+        const quizContainer = document.getElementById('quiz-list');
+
+        // Generar llista
+        function renderQuiz() {
+            quizContainer.innerHTML = '';
+            quizData.forEach((q, index) => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = "flex flex-col md:flex-row md:items-center justify-between bg-white p-4 rounded-xl shadow-sm border border-gray-100 gap-4";
+
+                itemDiv.innerHTML = `
+                    <div class="flex-1">
+                        <span class="font-bold text-purple-600 mr-2">${index + 1}.</span> 
+                        <span class="text-gray-800 font-medium">"${q.text}"</span>
+                        <p id="info-${index}" class="text-sm text-gray-500 mt-2 hidden">💡 ${q.info}</p>
+                    </div>
+                    <div class="flex-shrink-0">
+                        <select id="select-${index}" class="bg-gray-50 border border-purple-200 text-gray-900 text-sm rounded-lg focus:ring-purple-500 focus:border-purple-500 block w-full p-2.5 outline-none cursor-pointer">
+                            <option value="">-- Selecciona tipus --</option>
+                            <option value="estereotip">❌ Estereotip Masclista</option>
+                            <option value="trencadora">✅ Imatge Trencadora</option>
+                        </select>
+                    </div>
+                `;
+                quizContainer.appendChild(itemDiv);
+            });
+        }
+
+        function checkAnswers() {
+            let correct = 0;
+            let total = quizData.length;
+
+            quizData.forEach((q, index) => {
+                const selectElement = document.getElementById(`select-${index}`);
+                const infoElement = document.getElementById(`info-${index}`);
+                const parentDiv = selectElement.closest('.bg-white');
+
+                const userAnswer = selectElement.value;
+
+                // Mostrar informació
+                infoElement.classList.remove('hidden');
+
+                if (userAnswer === q.type) {
+                    correct++;
+                    parentDiv.classList.remove('border-gray-100', 'border-red-300');
+                    parentDiv.classList.add('border-green-400', 'bg-green-50');
+                } else if (userAnswer === '') {
+                    parentDiv.classList.remove('border-green-400', 'border-red-300');
+                    parentDiv.classList.add('border-yellow-300', 'bg-yellow-50');
+                } else {
+                    parentDiv.classList.remove('border-gray-100', 'border-green-400');
+                    parentDiv.classList.add('border-red-300', 'bg-red-50');
+                }
+            });
+
+            const resultDiv = document.getElementById('quiz-result');
+            resultDiv.classList.remove('hidden');
+
+            if (correct === total) {
+                resultDiv.className = "mt-6 text-center text-xl font-bold p-4 rounded-xl bg-green-100 text-green-800 border border-green-300";
+                resultDiv.innerHTML = `🎉 Super! ${correct}/${total}. Teniu un ull molt crític per detectar el sexisme a les imatges.`;
+            } else {
+                resultDiv.className = "mt-6 text-center text-xl font-bold p-4 rounded-xl bg-purple-100 text-purple-800 border border-purple-300";
+                resultDiv.innerHTML = `Heu encertat ${correct} de ${total}. Llegiu bé les respostes (💡) per entendre per què algunes imatges amaguen estereotips.`;
+            }
+        }
+
+        function resetQuiz() {
+            renderQuiz();
+            const resultDiv = document.getElementById('quiz-result');
+            resultDiv.classList.add('hidden');
+        }
+
+        // Inicialitzar
+        renderQuiz();
+
+    </script>
+</body>
+
+</html>
